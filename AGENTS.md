@@ -60,3 +60,5 @@
   연습 버튼은 색 외에 "✓ 정답 / ✕ 내 선택" 글자로도 구분. 파비콘 public/favicon.svg(돋보기).
 - GitHub Pages용: vite.config.ts에 base './'(빌드 결과의 파일 경로가 ./assets/… 상대 경로). 서버·DB 없이 브라우저만으로 동작(기록은 localStorage, 해시 주소).
   index.html은 맨 위 폴더에 있지만 빌드가 필요한 구조 — npm run build 후 dist 폴더 내용을 올린다. 글꼴만 외부(jsdelivr Pretendard).
+- GitHub: 저장소 kimkiwoo-turbo/Fake-news(공개), main에 올리면 .github/workflows/pages.yml이 빌드해서
+  https://kimkiwoo-turbo.github.io/Fake-news/ 에 자동 반영. BAZE 게시 주소(fakenews.baze.cloud)와는 따로 움직임.
